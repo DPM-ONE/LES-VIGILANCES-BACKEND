@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx nuxi *)",
+      "Bash(php artisan *)",
+      "Bash(sed -i \"s/definePageMeta\\({ middleware: \\\\['auth'\\\\] }\\)/definePageMeta\\({}\\)/\" /c/laragon/www/vigilances-frontend/app/pages/cartographie.vue)",
+      "Bash(sed -i 's/definePageMeta\\({ middleware: \\\\[\"auth\"\\\\] }\\);/definePageMeta\\({}\\);/' /c/laragon/www/vigilances-frontend/app/pages/centres-sante.vue)",
+      "Bash(sed -i 's/definePageMeta\\({ middleware: \\\\[\"auth\"\\\\] }\\);/definePageMeta\\({}\\);/' /c/laragon/www/vigilances-frontend/app/pages/dashboard.vue)",
+      "Bash(sed -i 's/definePageMeta\\({ middleware: \\\\[\"auth\"\\\\] }\\);/definePageMeta\\({}\\);/' \"/c/laragon/www/vigilances-frontend/app/pages/fiches/index.vue\")",
+      "Bash(sed -i 's/definePageMeta\\({ middleware: \\\\[\"auth\"\\\\] }\\);/definePageMeta\\({}\\);/' \"/c/laragon/www/vigilances-frontend/app/pages/fiches/nouvelle.vue\")"
+    ]
+  }
+}
